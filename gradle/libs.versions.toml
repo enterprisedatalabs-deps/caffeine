@@ -1,6 +1,6 @@
 [versions]
 asm = "9.6"
-auto-value = "1.10.4"
+auto-value = "1.11.1"
 awaitility = "4.2.0"
 bcel = "6.6.1"
 bnd = "6.4.0"
